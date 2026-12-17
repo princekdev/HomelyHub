@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Search, MapPin, Calendar, Users } from "lucide-react";
@@ -33,7 +34,7 @@ const SearchBar = ({ compact = false }) => {
           placeholder="Where are you going?"
           value={location}
           onChange={(e) => setLocation(e.target.value)}
-          className="w-full outline-none text-sm bg-transparent"
+          className="w-full outline-none text-sm text-gray-900 bg-transparent"
         />
       </div>
       <div className="flex-1 flex items-center gap-2 px-3 py-2 border-b md:border-b-0 md:border-r border-ink-100">
@@ -42,7 +43,7 @@ const SearchBar = ({ compact = false }) => {
           type="date"
           value={checkIn}
           onChange={(e) => setCheckIn(e.target.value)}
-          className="w-full outline-none text-sm bg-transparent"
+          className="w-full outline-none text-sm text-gray-900 bg-transparent"
           aria-label="Check-in"
         />
       </div>
@@ -52,7 +53,7 @@ const SearchBar = ({ compact = false }) => {
           type="date"
           value={checkOut}
           onChange={(e) => setCheckOut(e.target.value)}
-          className="w-full outline-none text-sm bg-transparent"
+          className="w-full outline-none text-sm text-gray-900 bg-transparent"
           aria-label="Check-out"
         />
       </div>
@@ -64,7 +65,7 @@ const SearchBar = ({ compact = false }) => {
           placeholder="Guests"
           value={guests}
           onChange={(e) => setGuests(e.target.value)}
-          className="w-full outline-none text-sm bg-transparent"
+          className="w-full outline-none text-sm text-gray-900 placeholder:text-gray-400 bg-transparent"
         />
       </div>
       <button type="submit" className="btn-primary shrink-0 justify-center">
